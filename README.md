@@ -55,8 +55,8 @@ Run each script with the folder that holds its inputs as the working directory
 
 ## Data availability
 
-- **16S rRNA reads** of infant and environmental samples: NCBI SRA, BioProject *to be added on acceptance* (`PRJNAXXXXXX` in the manuscript).
-- **Isolate genome assemblies**: NCBI, BioProject *to be added*.
+- **16S rRNA reads** of infant and environmental samples: NCBI SRA, BioProject *to be added on acceptance* (`PRJNA1560102` in the manuscript).
+- **Isolate genome assemblies**: NCBI, BioProject PRJNA1560102
 - **Clinical and sample-level metadata** are not distributed in this repository because they contain patient-level information. They are available from the corresponding author under the conditions of the ethics approval of the study.
 - Public VLBW cohorts used in Fig. 5 were downloaded from their original archives and reprocessed; accessions are listed in the manuscript.
 
