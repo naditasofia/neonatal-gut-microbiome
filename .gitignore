@@ -1,0 +1,25 @@
+# Data and generated figures are not tracked (clinical metadata is confidential;
+# sequence data are deposited in public archives, see README.md)
+*.csv
+*.tsv
+*.tsv.gz
+*.txt.gz
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.treefile
+*.svg
+*.png
+*.tiff
+*.tif
+*.jpeg
+*.jpg
+*.pdf
+figures/
+data/
+Picrust/
+.env
+.Rhistory
+.Rproj.user/
+.DS_Store

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript (see preferred-citation) and this repository."
+title: "neonatal-gut-microbiome: figure-generating code for the VLBW preterm gut microbiota maturation study"
+type: software
+version: 1.0.0
+date-released: 2026-12-14
+repository-code: "https://github.com/naditasofia/neonatal-gut-microbiome"
+license: MIT
+authors:
+  - family-names: Riera
+    given-names: Nadia
+    email: nriera@pasteur.edu.uy
+    affiliation: "Laboratorio de Genómica Microbiana, Institut Pasteur de Montevideo, Uruguay"
+preferred-citation:
+  type: article
+  title: "Microbiota maturation and ecological competition in very low birth weight preterm neonates"
+  authors:
+    - family-names: Riera
+      given-names: Nadia
+  year: 2026
+  notes: "Manuscript in preparation. Update with journal, DOI and full author list on publication."
